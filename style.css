@@ -1,0 +1,56 @@
+:root{
+  --bg:#0f172a; 
+  --card:#1e293b; 
+  --text:#ffffff;
+  --muted:#94a3b8; 
+  --accent:#3b82f6;
+}
+*{margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif}
+body{background:var(--bg);
+    color:var(--text);
+    padding:24px}
+.container{max-width:900px;
+    margin:auto}
+.search-form{display:flex;
+    gap:12px;
+    justify-content:center;
+    margin-bottom:24px}
+.search-form input{flex:1;
+    max-width:600px;
+    padding:14px;
+    border-radius:14px;
+    border:1px solid #334155;
+    background:var(--card);
+    color:var(--text)}
+.search-form button{padding:14px 22px;
+    border:none;
+    border-radius:14px;
+    background:var(--accent);
+    color:white;
+    cursor:pointer}
+.current-card{background:var(--card);
+    border-radius:24px;
+    padding:32px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:24px}
+.condition{color:var(--muted);
+    margin:6px 0}
+.current-temp{font-size:72px;
+    font-weight:bold}
+.current-icon{font-size:90px}
+.forecast-row{display:flex;
+    gap:16px;
+    overflow-x:auto;
+    padding-bottom:8px}
+.forecast-card{background:var(--card);
+    border-radius:20px;
+    padding:20px;
+    min-width:110px;
+    text-align:center}
+.forecast-card p{font-size:28px;
+    margin:10px 0}
